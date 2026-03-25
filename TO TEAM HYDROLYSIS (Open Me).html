@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Hydrolysis Letter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    p {
+      line-height: 1.8;
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    #typing,
+    #typing-goddess, #typing-formatting, #typing-leader, #typing-ppt, #typing-guardian, #typing-king {
+      white-space: pre-line;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: rgba(0,0,0,0.45);
+      padding: 30px;
+      border-radius: 20px;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+
+    .container.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 16px;
+      background: #fff;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 15px rgba(255,255,255,0.7);
+    }
+
+    .hidden { display: none; }
+
+    h1 { font-size: 2.2em; text-align: center; }
+    h2 { text-align: center; }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 0 -->
+  <div class="container" id="page0">
+    <h1>TO TEAM HYDROLYSIS</h1>
+    <button onclick="goTo('page1')">Click to open</button>
+  </div>
+
+  <!-- PAGE 1 -->
+  <div class="container hidden" id="page1">
+    <h1>FROM THE CHEMICAL MANIAC</h1>
+    <button onclick="goTo('page2')">Continue</button>
+  </div>
+
+  <!-- PAGE 2 (GENERAL LETTER) -->
+  <div class="container hidden" id="page2">
+    <h1>To My Most Memorable Groupmates,</h1>
+    <p id="typing"></p>
+    <button onclick="goTo('page3')">NEXT ➡️</button>
+  </div>
+
+  <!-- PAGE 3 (NICKNAME BUTTONS) -->
+  <div class="container hidden" id="page3">
+    <h2>Choose your Title 👇</h2>
+    <button onclick="openLetter('goddess')">Hydrolyzing Goddess / Separation Goddess</button><br>
+    <button onclick="openLetter('formatting')">Formatting Divinity</button><br>
+    <button onclick="openLetter('leader')">Leader of Headquarters</button><br>
+    <button onclick="openLetter('ppt')">PPT Sovereign</button><br>
+    <button onclick="openLetter('guardian')">The Guardian of Toxic Grounds</button><br>
+    <button onclick="openLetter('king')">The Synergizer King who is cooKING</button>
+  </div>
+
+  <!-- INDIVIDUAL LETTERS -->
+  <div class="container hidden" id="goddess">
+    <h2>Hydrolyzing Goddess / Separation Goddess</h2>
+    <p id="typing-goddess"></p>
+    <button onclick="goTo('final')">Next</button>
+  </div>
+
+  <div class="container hidden" id="formatting">
+    <h2>Formatting Divinity</h2>
+    <p id="typing-formatting"></p>
+    <button onclick="goTo('final')">Next</button>
+  </div>
+
+  <div class="container hidden" id="leader">
+    <h2>Leader of Headquarters</h2>
+    <p id="typing-leader"></p>
+    <button onclick="goTo('final')">Next</button>
+  </div>
+
+  <div class="container hidden" id="ppt">
+    <h2>PPT Sovereign</h2>
+    <p id="typing-ppt"></p>
+    <button onclick="goTo('final')">Next</button>
+  </div>
+
+  <div class="container hidden" id="guardian">
+    <h2>The Guardian of Toxic Grounds</h2>
+    <p id="typing-guardian"></p>
+    <button onclick="goTo('final')">Next</button>
+  </div>
+
+  <div class="container hidden" id="king">
+    <h2>The Synergizer King who is cooKING</h2>
+    <p id="typing-king"></p>
+    <button onclick="goTo('final')">Next</button>
+  </div>
+
+  <!-- FINAL PAGE -->
+  <div class="container hidden" id="final">
+    <h1>
+      All the memories we have made as TEAM HYDROLYSIS will forever be in my heart.<br>
+      I’ll repeat it again and again, thank you, TEAM 5, for your efforts, for the laughter, for the memories, and for trusting me until the end.<br>
+      I hope wherever man kayo ilagbot sa mundo, may God bless you and may all the memories and lessons be with you always.<br><br>
+      Chemical Maniac Signing off 🧪
+    </h1>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // GENERAL LETTER TEXT
+    const message = `This has been by far the most memorable group I have ever had. Layo najud kaayo tag naabtan and even at the start, we weren’t even sure kung sure na bajud ta ani na research or if naa pa tay lain or unsa man. From concrete aggregates, vermicomposting, and then we arrived sa akong gi propose na di pud ko sure if kani na bajud. We got the Synergistic effects of Sulfuric acid and citric acid in the Hydrolysis of PET plastics. I doubted myself kung kaya bajud ni nya akoa baya pud ning proposal, so dapat sure pud ko noh so I was very pressured. The pressure was pressurizing me. I got close with a lot of people because of this group and im grateful because of it. We went from proposing this research, getting accepted, revising, checking, revising, checking, then nag buot2 tag trials na ambot pila nato ka stainless steel na tray ang gilabay, nag order tag murag fake man na sulfuric acid sa shopee astang mahala saatong nagasto nya walay results nisamot ang doubt, revising napud, checking napud, regular meetings, practice, proposal defense, revision, nag kara2 ug email sa Chemline para ma deliver ang chemicals nya gi meet up pa diay jpon sa davao, then nag DORSU nata na astang karawa, hapit pajud mu give up kay walay TPA pero on the spot ra japon nato na solve, failures sa first batch, changing the plans and methods, researching what to do, finding solutions, applying them, success murag?, near success kay ang SET A wala kaayo ni dry, nakabuak TAYO ug mga gamit sa DORSU nya nakasala sa sink, gilimpyohan tanan nya gi replace, amot amot nya mag amot, stress and relief and stress napud, final defense, publication, then last major na amot, then….finally, we are here… naka publish…naka bookbind...mu graduate.\n\nSo many challenges and obstacles that we faced together, its an understatement to say that we have put in so much effort to make this happen. Murag wala jud ta nag away kani na group, closest ra guro kay masuko kay doy2 kay sigig joke2. Im so grateful to have you guys as my groupmates. At first katong ila yogen man unta ko na group pero gipa balhin ko sa group nila keth then ni ana jud ko na “aw men” HAHAHAHAHAHAHA no offense pero mao jud to akong nabati at the time pero now, after everything, I can say na it was destiny na nabutang ko sa group 5 and I have no regrets being here, instead I'm so thankful for the Gods above. This is the first group na I actually learned how to do research, how to work as a team, and how to lead despite me not being the best nor do I have the confidence to back it up since ngl katong mga research sauna na grades deadweight ra kaayo ko and looking back I'm embarrassed to see myself doing what I did back then. But now I'm glad that I learned to be better, to be someone who puts his share of effort, and to be able to somehow lead this team in some way kay ma pressure mn ko kay akoa mang proposal, and to be someone that can say “I am proud” pero shout out ra sakong leader si Keth siya jud ang bida sa show. Im beyond thankful for the memories, lessons, and friendship I got from being in this team.`;
+
+    let index = 0;
+    function typeWriter() {
+      if (index < message.length) {
+        document.getElementById("typing").innerHTML += message.charAt(index);
+        index++;
+        setTimeout(typeWriter, 20);
+      }
+    }
+
+    // INDIVIDUAL LETTERS TEXT
+    const letters = {
+      goddess: `Thank you so much Keth, for being the leading force of this team by planning meetings, organizing plans, and stepping up when no one would. You often say na ako ang leader instead of you since akoa maning proposal and ako man ang most naka balo sa topic and methods but I can say that I am merely the assistant leader because you are the true na mayhawak sa beat at mayhawak sa gabi. Without your leadership, this group wouldn’t be “Team Hydrolysis”.  You are the Separation Goddess during our data collection; without your expertise in the separation of liquid and solid, no such TPA could be gathered. Even though niingon ko na proud ko sakong sarili for being able to contribute much to this team, makaingon jud ko na mas grabe jud kag effort since mag tinapol man gd ko usahaya (mostly?) so murag ikaw jud naga step up. I'm grateful to have you as our leader, Keth – Separation Goddess.`,
+      formatting: `Thank you, Antonia, for being the leading force for the formatting section of this research group. Without your extreme precision in checking for mistakes and making sure that our paper follows the guidelines, na gi send ni sir tong daghan kaayo na to be honest wa jud nako to nabasa, then our research team would not have been able to succeed. I know lisod jud kaayo to siya na job since kada naay idungag malahi napud format and naa napud I change, I check nasad, then even after checking tanan na pages kay naan apud revisions and naa npud ma change. Every time na naay changes sa paper, your effort truly shines. During the data collection murag sigi ra tikag masugo unta wala ka nag lagot kay bossy ra kaayo ko huhu. Murag ang closest na nakatabang sa formatting is Keth siguro, so I'm truly grateful to have you as our Formatting Divinity.`,
+      leader: `Thank you, Jeanne, the Leader of the Headquarters. I can say that you have been an all-rounder within the group. Sometimes naa ka sa background of the study, other times nag help ka sa PPT, other times naa kay random nga gi-revise, etc. Your effort in this team is appreciated, even the unseen ones. I’m grateful kay even if sigi ramig intrude sa inyong House, payts rajud kaayo saimo dra mag meet. Makaulaw pud kay murag kada adto naa jud lami na makaon even if muingon namig ayaw ra, naa jud nay makaon. Thank you pud sa imong parents kay even after katong grabe na disaster kay nasunog na ang hot plate and astang asoha jud wala mi ninyo gi banned didto .Thank you for accommodating us when we have meetings and thank you pud sa pag kuha sa mga chemicals sa Davao. When you are given a task you are sure to complete it, and that has truly helped our team a lot. I'm grateful to have you as a teammate, Jeanne – The Leader of the Headquarters.`,
+      ppt: `Thank you, Nover, the PPT sovereignty. Even if dili ka always sugtan sa meeting or dili ka always present kay nasakit ka, you still help in any way you can, especially sa imong specialty, the PPT for our defense. I'm grateful for your effort in making the PPT para sa atong research and helping as well in other aspects such as the background of the study, etc. I'm proud to have you as a groupmate, Nover – The PPT Sovereign.`,
+      guardian: `Thank you, Justin, the Guardian of Toxic grounds. You're not someone to be undermined because not only did you provide the good vibes, but also the effort to back it up. Kung naay ipa himo saimo, you always complete, when naay isugo saimo, G na G ka, and when kulang ang jokes, mag provide jud ka even if not the right moment. From the first trial jud na kita2 ra, you were present and you assisted greatly and im grateful to have you as a teammate. Murag every meeting naa jud ka, every trial naa jud ka, and even if gikan ka nag training or what kay G rajud kayka mu apas. Thank you also for “disposing” the used chemicals in the proper manner during our data collection, and of course, that is why you are called the Guardian of Toxic Grounds. I am truly grateful to have you as a teammate, Justin – Guardian of Toxic Grounds. (For legal purposes: The chemicals were treated beforehand and neutralized before disposal)`,
+      king: `Thank you, Mark, The Synergizer King, the one who is cooKING. You are someone who, alongside Justin, is very G ra sa tanan and im grateful for that. From your presence sa first jud na trial na kita ra nag buot2 ug luto sainyong balay to the actual data collection sa dorsu you have been of great help. Ikaw ang gina byaan ra nko didto sa pikas na room para mag bantay sa mga giluto while we prepare sa other room and that has greatly helped our data collection. Im truly thankful to have you as a teammate, Mark – the Synergizer King.`
+    };
+
+    function goTo(pageId) {
+      document.querySelectorAll('.container').forEach(p => {
+        p.classList.add('hidden');
+        p.classList.remove('active');
+      });
+
+      let page = document.getElementById(pageId);
+      page.classList.remove('hidden');
+
+      setTimeout(() => {
+        page.classList.add('active');
+      }, 50);
+
+      // Typing effect for general letter
+      if (pageId === 'page2') {
+        document.getElementById("typing").innerHTML = "";
+        index = 0;
+        typeWriter();
+      }
+
+      // Typing effect for individual letters
+      if (letters[pageId]) {
+        let el = document.getElementById(`typing-${pageId}`);
+        if (!el) return;
+        el.innerHTML = "";
+        let idx = 0;
+        const txt = letters[pageId];
+        function typeLetter() {
+          if (idx < txt.length) {
+            el.innerHTML += txt.charAt(idx);
+            idx++;
+            setTimeout(typeLetter, 20);
+          }
+        }
+        typeLetter();
+      }
+    }
+
+    function openLetter(id) {
+      goTo(id);
+    }
+
+    window.onload = function() {
+      document.getElementById('page0').classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
